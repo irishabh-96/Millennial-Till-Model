@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/1052224089.svg)](https://doi.org/10.5281/zenodo.20207401)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158955.svg)](https://doi.org/10.5281/zenodo.25158955)
 
 # Millennial-Till Model
 
