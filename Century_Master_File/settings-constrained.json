@@ -1,0 +1,432 @@
+{
+  "parameters": [
+    "kls",
+    "klm",
+    "ka",
+    "ks",
+    "kp"
+  ],
+  "bounds": {
+    "kls": [
+      0.01,
+      0.1
+    ],
+    "klm": [
+      0.045,
+      0.45
+    ],
+    "ka": [
+      0.00440391586597218,
+      0.0220195793298609
+    ],
+    "ks": [
+      0.00020709768614874372,
+      0.00041419537229748745
+    ],
+    "kp": [
+      5.5226049639665e-06,
+      4.141953722974875e-05
+    ]
+  },
+  "shared": {
+    "z5": 0.3,
+    "pli": 0.66,
+    "kls": 0.01,
+    "LigFrac": 0.3,
+    "klm": 0.045,
+    "ka": 0.022019579329860896,
+    "c1": 0.85,
+    "c2": 0.68,
+    "ks": 0.0004141827758405068,
+    "kp": 2.858237541851143e-05,
+    "plsa": 0.5,
+    "psa": 0.42,
+    "plma": 0.45,
+    "ppa": 0.45,
+    "plss": 0.7,
+    "pap": 0.004,
+    "psp": 0.03
+  },
+  "soc_pools": [
+    "ACTIVE",
+    "SLOW",
+    "PASSIVE"
+  ],
+  "weather_years": 50,
+  "window_years": 100,
+  "min_years": 3000,
+  "max_years": 10000,
+  "consecutive_passes": 1,
+  "relative_tolerance": 0.01,
+  "absolute_drift_gC_m2_year": 0.1,
+  "moisture_tolerance": 1e-06,
+  "seed": 2026,
+  "sites": {
+    "POI": {
+      "observed_soc": 7344,
+      "inputs": {
+        "sh": 0.36,
+        "sw": 0.42,
+        "sstar": 0.76,
+        "emax": 0.0019,
+        "ew": 0.00018999999999999998,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.16,
+        "kstot": 0.16,
+        "phitex": 0.5,
+        "phitot": 0.5,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 6.3,
+        "sfc": 0.8,
+        "CS_Fr": 79,
+        "alpha_m": 0.01442,
+        "lambda_day": 0.18999999999999997,
+        "annual_avg_npp": 456.3,
+        "dbm": 1.938,
+        "SAN": 21
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 1048.8,
+        "SLOW0": 2097.6,
+        "PASSIVE0": 7341.6,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.52,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "ZAN": {
+      "observed_soc": 4200,
+      "inputs": {
+        "sh": 0.19,
+        "sw": 0.24,
+        "sstar": 0.57,
+        "emax": 0.0031,
+        "ew": 0.00031,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.88,
+        "kstot": 0.88,
+        "phitex": 0.55,
+        "phitot": 0.55,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 19.4,
+        "sfc": 0.65,
+        "CS_Fr": 46,
+        "alpha_m": 0.016640000000000002,
+        "lambda_day": 0.23999999999999996,
+        "annual_avg_npp": 996.5,
+        "dbm": 1.79,
+        "SAN": 54
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 553,
+        "SLOW0": 1106,
+        "PASSIVE0": 3871,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.589,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "PGL": {
+      "observed_soc": 9030,
+      "inputs": {
+        "sh": 0.36,
+        "sw": 0.42,
+        "sstar": 0.76,
+        "emax": 0.0025,
+        "ew": 0.00025,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.79,
+        "kstot": 0.79,
+        "phitex": 0.43,
+        "phitot": 0.43,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 10.5,
+        "sfc": 0.8,
+        "CS_Fr": 75,
+        "alpha_m": 0.01188,
+        "lambda_day": 0.22,
+        "annual_avg_npp": 560,
+        "dbm": 1.6,
+        "SAN": 25
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 783.3,
+        "SLOW0": 1567,
+        "PASSIVE0": 5483,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.35,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "BC": {
+      "observed_soc": 3430,
+      "inputs": {
+        "sh": 0.47,
+        "sw": 0.52,
+        "sstar": 0.78,
+        "emax": 0.0034000000000000002,
+        "ew": 0.00034,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.34,
+        "kstot": 0.34,
+        "phitex": 0.54,
+        "phitot": 0.54,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 17.8,
+        "sfc": 1.0,
+        "CS_Fr": 70,
+        "alpha_m": 0.01512,
+        "lambda_day": 0.17,
+        "annual_avg_npp": 492.8,
+        "dbm": 1.442,
+        "SAN": 30
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 308.94,
+        "SLOW0": 617.88,
+        "PASSIVE0": 2162.58,
+        "RSD0": 0,
+        "NPP_c": 0,
+        "db0": 1.355,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "JIN": {
+      "observed_soc": 2970,
+      "inputs": {
+        "sh": 0.19,
+        "sw": 0.24,
+        "sstar": 0.57,
+        "emax": 0.0031,
+        "ew": 0.00031,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.28,
+        "kstot": 0.28,
+        "phitex": 0.53,
+        "phitot": 0.53,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 10.1,
+        "sfc": 0.65,
+        "CS_Fr": 70,
+        "alpha_m": 0.01331,
+        "lambda_day": 0.13,
+        "annual_avg_npp": 419.8,
+        "dbm": 1.405,
+        "SAN": 30
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 200.5,
+        "SLOW0": 401,
+        "PASSIVE0": 1403,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.35,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "DOU": {
+      "observed_soc": 3690,
+      "inputs": {
+        "sh": 0.36,
+        "sw": 0.42,
+        "sstar": 0.76,
+        "emax": 0.0034999999999999996,
+        "ew": 0.00035000000000000005,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.36,
+        "kstot": 0.36,
+        "phitex": 0.42,
+        "phitot": 0.42,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 20,
+        "sfc": 0.8,
+        "CS_Fr": 53,
+        "alpha_m": 0.012199999999999999,
+        "lambda_day": 0.22,
+        "annual_avg_npp": 737.3,
+        "dbm": 1.507,
+        "SAN": 47
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 291.8,
+        "SLOW0": 583.6,
+        "PASSIVE0": 2043,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.42,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "LOU": {
+      "observed_soc": 4050,
+      "inputs": {
+        "sh": 0.19,
+        "sw": 0.24,
+        "sstar": 0.57,
+        "emax": 0.0027,
+        "ew": 0.00027,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.17,
+        "kstot": 0.17,
+        "phitex": 0.47,
+        "phitot": 0.47,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 6.5,
+        "sfc": 0.65,
+        "CS_Fr": 64,
+        "alpha_m": 0.00915,
+        "lambda_day": 0.15,
+        "annual_avg_npp": 306.6,
+        "dbm": 1.464,
+        "SAN": 36
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 369.9,
+        "SLOW0": 793.8,
+        "PASSIVE0": 278,
+        "NPP_c": 0,
+        "RSD0": 0,
+        "db0": 1.35,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    },
+    "AF": {
+      "observed_soc": 3770,
+      "inputs": {
+        "sh": 0.19,
+        "sw": 0.24,
+        "sstar": 0.57,
+        "emax": 0.0038900000000000002,
+        "ew": 0.00038899999999999997,
+        "zr": 0.2,
+        "rstar": 0.0,
+        "kstex": 0.08,
+        "kstot": 0.08,
+        "phitex": 0.45,
+        "phitot": 0.45,
+        "m_prime": 0.286,
+        "m": 1.5,
+        "t": 13.8,
+        "sfc": 0.65,
+        "CS_Fr": 62,
+        "alpha_m": 0.0055899999999999995,
+        "lambda_day": 0.18999999999999997,
+        "annual_avg_npp": 485.5,
+        "dbm": 1.542,
+        "SAN": 38
+      },
+      "initial": {
+        "s": 0.5,
+        "StrLitter0": 50,
+        "MetLitter0": 20,
+        "ACTIVE0": 366.4,
+        "SLOW0": 732.7,
+        "PASSIVE0": 2564.6,
+        "RSD0": 0,
+        "NPP_c": 0,
+        "db0": 1.43,
+        "dbp0": 0.78,
+        "dt": 0.041666666666666664
+      },
+      "nt_residue_rule": "add_at_harvest_and_carry_over"
+    }
+  },
+  "note": "Five shared rates; bounds are 0.1x to 10x starting values. All eight sites use additive surface-residue carryover. SOC includes the two soil litter pools and three SOM pools; excludes surface residue and crop biomass. Uploaded site-specific kp starting values are overridden by the requested shared five-rate trial vector.",
+  "constrained_calibration": {
+    "fixed_parameters": [
+      "kls",
+      "klm"
+    ],
+    "fitted_parameters": [
+      "ka",
+      "ks",
+      "kp"
+    ],
+    "pool_contribution_percent": {
+      "ACTIVE": {
+        "Lower": 2,
+        "Upper": 6
+      },
+      "SLOW": {
+        "Lower": 40,
+        "Upper": 65
+      },
+      "PASSIVE": {
+        "Lower": 30,
+        "Upper": 55
+      }
+    },
+    "mean_turnover_years": {
+      "ACTIVE": {
+        "Lower": 1,
+        "Upper": 5
+      },
+      "SLOW": {
+        "Lower": 20,
+        "Upper": 40
+      },
+      "PASSIVE": {
+        "Lower": 200,
+        "Upper": 1500
+      }
+    },
+    "optimizer": "SLSQP",
+    "success": true,
+    "minimum_estimated_constraint": 1.0093903490826506e-10,
+    "direct_turnover_verified": true,
+    "screening_samples": 10000,
+    "hydraulics": "texture only"
+  }
+}
